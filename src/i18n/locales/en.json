@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "raduke.tech — Guilherme Lopes Ferreira",
+    "description": "raduke.tech — bespoke full-stack and Web3 development, direct with Guilherme Lopes Ferreira.",
+    "ogTitle": "raduke.tech",
+    "ogDescription": "One-person software house by Guilherme Lopes Ferreira — Web3, DeFi, and full-stack products."
+  },
+  "nav": {
+    "ariaLabel": "Main navigation",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "langAriaLabel": "Language switcher",
+    "menuAriaLabel": "Open menu",
+    "menuCloseAriaLabel": "Close menu",
+    "logoAriaLabel": "raduke.tech, home page"
+  },
+  "hero": {
+    "symbolAlt": "raduke.tech symbol",
+    "eyebrow": "One-person software house",
+    "title": "Unleash a Raduke on your business",
+    "subtitle": "Full-stack and Web3 development, built to spec — direct with me, no teams, no middlemen.",
+    "ctaProjects": "See projects",
+    "ctaContact": "Talk to me"
+  },
+  "about": {
+    "eyebrow": "About raduke.tech",
+    "name": "Guilherme Lopes Ferreira",
+    "role": "Senior Blockchain Fullstack Engineer",
+    "body": "10 years of software development experience, 8 of them in Web3. Frontend, backend, DeFi — all delivered directly by me, no team, no middlemen.",
+    "stackLabel": "Stack",
+    "protocolsLabel": "Protocols & networks",
+    "eduLabel": "Education",
+    "eduValue": "B.Sc. in Computer Science — UNESP",
+    "langsLabel": "Languages",
+    "langsValue": "Portuguese, English, Spanish"
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Recent work",
+    "items": [
+      {
+        "name": "greenpill.com.br",
+        "type": "Institutional site",
+        "desc": "Institutional site for the Greenpill Brasil movement, focused on regenerative economy branding.",
+        "url": "https://greenpill.com.br",
+        "linkLabel": "Visit site"
+      },
+      {
+        "name": "capsula.greenpill.com.br",
+        "type": "Product",
+        "desc": "Digital product within the Greenpill ecosystem, with signup flows and capsule tracking.",
+        "url": "https://capsula.greenpill.com.br",
+        "linkLabel": "Visit product"
+      },
+      {
+        "name": "greengoods.app",
+        "type": "PWA",
+        "desc": "Progressive Web App for the Green Goods ecosystem, built mobile-first.",
+        "url": "https://greengoods.app",
+        "linkLabel": "Open app"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your project",
+    "body": "Write to me directly — I answer personally.",
+    "emailCta": "Send an email",
+    "githubAriaLabel": "Guilherme Lopes Ferreira's GitHub",
+    "linkedinAriaLabel": "Guilherme Lopes Ferreira's LinkedIn"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "logoAriaLabel": "raduke.tech"
+  }
+}
